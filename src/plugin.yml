@@ -1,0 +1,5 @@
+name: ZArena
+version: 1.0.0
+author: DarkPhantom1337
+description: RP Commands
+main: ua.darkphantom1337.z_arena.Main
